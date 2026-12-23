@@ -1,0 +1,29 @@
+digraph "reset_sync" {
+label="reset_sync";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="async_rst_n", color="black", fontcolor="black" ];
+n2 [ shape=octagon, label="clk", color="black", fontcolor="black" ];
+n3 [ shape=diamond, label="sync_reg", color="black", fontcolor="black" ];
+n4 [ shape=octagon, label="sync_rst_n", color="black", fontcolor="black" ];
+v0 [ label="1'1" ];
+c9 [ shape=record, label="{{<p5> C|<p6> D|<p7> R}|$1166\n$_DFF_PN0_|{<p8> Q}}" ];
+x1 [ shape=record, style=rounded, label="<s0> 0:0 - 0:0 " ];
+c9:p8:e -> x1:w [arrowhead=odiamond, arrowtail=odiamond, dir=both, colorscheme="dark28", color="8", fontcolor="8", label=""];
+c10 [ shape=record, label="{{<p5> C|<p6> D|<p7> R}|$1167\n$_DFF_PN0_|{<p8> Q}}" ];
+x2 [ shape=record, style=rounded, label="<s0> 0:0 - 0:0 " ];
+x2:e -> c10:p6:w [arrowhead=odiamond, arrowtail=odiamond, dir=both, colorscheme="dark28", color="4", fontcolor="4", label=""];
+x3 [ shape=record, style=rounded, label="<s0> 0:0 - 1:1 " ];
+c10:p8:e -> x3:w [arrowhead=odiamond, arrowtail=odiamond, dir=both, colorscheme="dark28", color="6", fontcolor="6", label=""];
+x4 [ shape=record, style=rounded, label="<s0> 1:1 - 0:0 " ];
+n1:e -> c10:p7:w [colorscheme="dark28", color="5", fontcolor="5", label=""];
+n1:e -> c9:p7:w [colorscheme="dark28", color="5", fontcolor="5", label=""];
+n2:e -> c10:p5:w [colorscheme="dark28", color="2", fontcolor="2", label=""];
+n2:e -> c9:p5:w [colorscheme="dark28", color="2", fontcolor="2", label=""];
+x1:s0:e -> n3:w [colorscheme="dark28", color="8", fontcolor="8", label=""];
+x3:s0:e -> n3:w [colorscheme="dark28", color="8", fontcolor="8", label=""];
+n3:e -> x2:s0:w [colorscheme="dark28", color="8", fontcolor="8", label=""];
+n3:e -> x4:s0:w [colorscheme="dark28", color="8", fontcolor="8", label=""];
+x4:e -> n4:w [colorscheme="dark28", color="3", fontcolor="3", label=""];
+v0:e -> c9:p6:w [colorscheme="dark28", color="1", fontcolor="1", label=""];
+}

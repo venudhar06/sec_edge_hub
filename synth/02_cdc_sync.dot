@@ -1,0 +1,24 @@
+digraph "cdc_sync" {
+label="cdc_sync";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="clk", color="black", fontcolor="black" ];
+n2 [ shape=octagon, label="d_in", color="black", fontcolor="black" ];
+n3 [ shape=octagon, label="d_out", color="black", fontcolor="black" ];
+n4 [ shape=octagon, label="rst_n", color="black", fontcolor="black" ];
+n5 [ shape=diamond, label="stage1", color="black", fontcolor="black" ];
+n6 [ shape=diamond, label="stage2", color="black", fontcolor="black" ];
+c11 [ shape=record, label="{{<p7> C|<p8> D|<p9> R}|$1168\n$_DFF_PN0_|{<p10> Q}}" ];
+c12 [ shape=record, label="{{<p7> C|<p8> D|<p9> R}|$1169\n$_DFF_PN0_|{<p10> Q}}" ];
+x0 [shape=box, style=rounded, label="BUF"];
+n1:e -> c11:p7:w [colorscheme="dark28", color="8", fontcolor="8", label=""];
+n1:e -> c12:p7:w [colorscheme="dark28", color="8", fontcolor="8", label=""];
+n2:e -> c12:p8:w [colorscheme="dark28", color="4", fontcolor="4", label=""];
+x0:e:e -> n3:w [colorscheme="dark28", color="6", fontcolor="6", label=""];
+n4:e -> c11:p9:w [colorscheme="dark28", color="5", fontcolor="5", label=""];
+n4:e -> c12:p9:w [colorscheme="dark28", color="5", fontcolor="5", label=""];
+c12:p10:e -> n5:w [colorscheme="dark28", color="2", fontcolor="2", label=""];
+n5:e -> c11:p8:w [colorscheme="dark28", color="2", fontcolor="2", label=""];
+c11:p10:e -> n6:w [colorscheme="dark28", color="8", fontcolor="8", label=""];
+n6:e -> x0:w:w [colorscheme="dark28", color="8", fontcolor="8", label=""];
+}

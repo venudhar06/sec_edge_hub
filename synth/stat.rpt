@@ -1,0 +1,253 @@
+
+23. Printing statistics.
+
+=== $paramod\async_fifo\DATA_WIDTH=32\ADDR_WIDTH=4 ===
+
+   Number of wires:               1530
+   Number of wire bits:           2624
+   Number of public wires:          38
+   Number of public wire bits:     636
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2574
+     $_ANDNOT_                      62
+     $_AND_                          2
+     $_AOI3_                         1
+     $_AOI4_                        32
+     $_DFF_PN0_                     19
+     $_DFF_PN1_                      1
+     $_DFF_P_                      512
+     $_MUX_                       1056
+     $_NAND_                         9
+     $_NOR_                          5
+     $_NOT_                        398
+     $_OAI4_                       192
+     $_ORNOT_                       40
+     $_OR_                         215
+     $_XNOR_                         8
+     $_XOR_                         20
+     $paramod\cdc_sync\WIDTH=5       2
+
+=== $paramod\axi_lite_regs\ADDR_WIDTH=8\DATA_WIDTH=32 ===
+
+   Number of wires:                821
+   Number of wire bits:           1819
+   Number of public wires:          33
+   Number of public wire bits:     651
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1564
+     $_ANDNOT_                      99
+     $_AND_                          3
+     $_AOI3_                        52
+     $_AOI4_                        64
+     $_DFF_PN0_                    360
+     $_DFF_PN1_                     34
+     $_MUX_                        548
+     $_NAND_                         3
+     $_NOR_                          7
+     $_NOT_                        201
+     $_OAI3_                         2
+     $_OAI4_                        99
+     $_ORNOT_                       25
+     $_OR_                          67
+
+=== $paramod\cdc_sync\WIDTH=5 ===
+
+   Number of wires:                  6
+   Number of wire bits:             22
+   Number of public wires:           6
+   Number of public wire bits:      22
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     $_DFF_PN0_                     10
+
+=== $paramod\spi_master\CLK_DIV=4\SAMPLE_PERIOD=1000 ===
+
+   Number of wires:                431
+   Number of wire bits:            591
+   Number of public wires:          16
+   Number of public wire bits:      97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                587
+     $_ANDNOT_                      59
+     $_AND_                          1
+     $_AOI3_                        15
+     $_DFF_PN0_                     79
+     $_DFF_PN1_                     14
+     $_MUX_                        129
+     $_NAND_                        20
+     $_NOR_                         22
+     $_NOT_                         36
+     $_OAI3_                        27
+     $_OAI4_                        21
+     $_ORNOT_                       24
+     $_OR_                          90
+     $_XNOR_                         6
+     $_XOR_                         44
+
+=== anomaly_det ===
+
+   Number of wires:                878
+   Number of wire bits:           1135
+   Number of public wires:          16
+   Number of public wire bits:     167
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1082
+     $_ANDNOT_                     187
+     $_AND_                         25
+     $_AOI3_                        79
+     $_AOI4_                         2
+     $_DFF_PN0_                    114
+     $_MUX_                        177
+     $_NAND_                        22
+     $_NOR_                         43
+     $_NOT_                         60
+     $_OAI3_                        60
+     $_ORNOT_                       11
+     $_OR_                          66
+     $_XNOR_                        65
+     $_XOR_                        171
+
+=== ascon128_core ===
+
+   Number of wires:               4775
+   Number of wire bits:           6551
+   Number of public wires:          24
+   Number of public wire bits:    1291
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5780
+     $_ANDNOT_                     362
+     $_AND_                         51
+     $_AOI3_                        14
+     $_AOI4_                       317
+     $_DFF_PN0_                    519
+     $_MUX_                       1600
+     $_NAND_                         2
+     $_NOR_                          4
+     $_NOT_                        819
+     $_OAI3_                       323
+     $_OAI4_                         9
+     $_ORNOT_                       65
+     $_OR_                         145
+     $_XNOR_                       486
+     $_XOR_                       1064
+
+=== cdc_sync ===
+
+   Number of wires:                  6
+   Number of wire bits:              6
+   Number of public wires:           6
+   Number of public wire bits:       6
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $_DFF_PN0_                      2
+
+=== clk_gate ===
+
+   Number of wires:                  5
+   Number of wire bits:              5
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $_AND_                          1
+     $_DLATCH_P_                     1
+     $_NOT_                          1
+
+=== reset_sync ===
+
+   Number of wires:                  4
+   Number of wire bits:              5
+   Number of public wires:           4
+   Number of public wire bits:       5
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $_DFF_PN0_                      2
+
+=== sec_edge_hub_top ===
+
+   Number of wires:                420
+   Number of wire bits:           1305
+   Number of public wires:          48
+   Number of public wire bits:     743
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                765
+     $_ANDNOT_                      83
+     $_AND_                         20
+     $_DFF_PN0_                    192
+     $_DFF_PN1_                      1
+     $_MUX_                        159
+     $_NAND_                        63
+     $_NOR_                         14
+     $_ORNOT_                       12
+     $_OR_                          85
+     $_XNOR_                        43
+     $_XOR_                         85
+     $paramod\async_fifo\DATA_WIDTH=32\ADDR_WIDTH=4      1
+     $paramod\axi_lite_regs\ADDR_WIDTH=8\DATA_WIDTH=32      1
+     $paramod\spi_master\CLK_DIV=4\SAMPLE_PERIOD=1000      1
+     anomaly_det                     1
+     ascon128_core                   1
+     cdc_sync                        1
+     clk_gate                        1
+     reset_sync                      1
+
+=== design hierarchy ===
+
+   sec_edge_hub_top                  1
+     $paramod\async_fifo\DATA_WIDTH=32\ADDR_WIDTH=4      1
+       $paramod\cdc_sync\WIDTH=5      2
+     $paramod\axi_lite_regs\ADDR_WIDTH=8\DATA_WIDTH=32      1
+     $paramod\spi_master\CLK_DIV=4\SAMPLE_PERIOD=1000      1
+     anomaly_det                     1
+     ascon128_core                   1
+     cdc_sync                        1
+     clk_gate                        1
+     reset_sync                      1
+
+   Number of wires:               8882
+   Number of wire bits:          14085
+   Number of public wires:         201
+   Number of public wire bits:    3644
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              12369
+     $_ANDNOT_                     852
+     $_AND_                        103
+     $_AOI3_                       161
+     $_AOI4_                       415
+     $_DFF_PN0_                   1307
+     $_DFF_PN1_                     50
+     $_DFF_P_                      512
+     $_DLATCH_P_                     1
+     $_MUX_                       3669
+     $_NAND_                       119
+     $_NOR_                         95
+     $_NOT_                       1515
+     $_OAI3_                       412
+     $_OAI4_                       321
+     $_ORNOT_                      177
+     $_OR_                         668
+     $_XNOR_                       608
+     $_XOR_                       1384
+
