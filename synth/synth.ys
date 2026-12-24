@@ -1,0 +1,38 @@
+# 1. Read all RTL files
+read_verilog rtl/reset_sync.v
+read_verilog rtl/cdc_sync.v
+read_verilog rtl/clk_gate.v
+read_verilog rtl/async_fifo.v
+read_verilog rtl/spi_master.v
+read_verilog rtl/anomaly_det.v
+read_verilog rtl/ascon128_core.v
+read_verilog rtl/axi_lite_regs.v
+read_verilog rtl/sec_edge_hub_top.v
+
+# 2. Elaborate & verify hierarchy
+hierarchy -check -top sec_edge_hub_top
+
+# 3. High-level synthesis passes (unrolled)
+proc
+opt
+fsm
+opt
+memory
+opt
+
+# 4. Technology mapping to generic gates
+techmap
+opt
+dfflibmap
+abc -g AND,NAND,OR,NOR,XOR,XNOR,MUX
+opt_clean -purge
+
+# 5. Structural signoff check (fails if any loop/conflict/undriven net)
+tee -o synth/check.rpt check -assert
+
+# 6. Save cell/FF/latch report
+tee -o synth/stat.rpt stat
+
+# 7. Export netlists
+write_verilog -noattr synth/sec_edge_hub_generic.v
+write_json synth/sec_edge_hub_generic.json
